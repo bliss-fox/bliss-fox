@@ -14,7 +14,7 @@
 
 <img src="./assets/branch.svg" width="30" height="30" align="center" alt=""> **[GraphFlow](https://github.com/Roarpeng/GraphFlow)** · [7 个 PR 已合并](https://github.com/Roarpeng/GraphFlow/pulls?q=is%3Apr+author%3Abliss-fox+is%3Amerged)
 
-我为这款开源代码知识图谱工具修复了几个容易被忽略的问题，并补上了回归测试。
+我为这款开源代码知识图谱工具提交了 4 个缺陷修复和 3 个维护改动，均已合入 [v3.8.0](https://github.com/Roarpeng/GraphFlow/tree/v3.8.0)。以下三项都带有[回归测试](https://github.com/Roarpeng/GraphFlow/tree/v4.0.0/tests)。
 
 - [#73](https://github.com/Roarpeng/GraphFlow/pull/73) **配置保护**　安装器遇到无法解析的配置时备份原件并拒绝覆盖，正常更新时采用原子写入。
 - [#67](https://github.com/Roarpeng/GraphFlow/pull/67) **符号重命名**　重命名 `el` 时不再误改 `$el`，也支持中文标识符。
