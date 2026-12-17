@@ -5,11 +5,11 @@
   </picture>
 </p>
 
-你好，我是 **镜微尘**。我用 C++ 模拟机械运动，用 Python 评测智能体，也参与开源开发工具的维护。
+你好，我是 **镜微尘**。我用 C++ 模拟机械运动，用 Python 评测智能体。
 
-### <img src="./assets/pendulum.svg" width="30" height="30" align="center" alt=""> [Genesis](https://github.com/bliss-fox/Genesis) · 物理仿真工作台 `开发中`
+### <img src="./assets/pendulum.svg" width="30" height="30" align="center" alt=""> [Genesis](https://github.com/bliss-fox/Genesis) · 物理仿真工作台
 
-**把支点向右移 60 mm，同一块板会往哪边摆？** 在 Genesis 里，你可以画出零件轮廓，设定厚度和密度，拖动支点，按住空格键试摆。我用 OCCT 计算质量、质心和转动惯量，用 Project Chrono 模拟绕轴运动。
+**把支点向右移 60 mm，同一块板会往哪边摆？** 在我正在开发的 Genesis 里，你可以画出零件轮廓，设定厚度和密度，拖动支点，按住空格键试摆。工作台用 OCCT 计算质量、质心和转动惯量，用 Project Chrono 模拟绕轴运动。
 
 [![Genesis 试摆示例。金色支点由左向右越过黑白质心标记后，L 形板从顺时针起摆变为逆时针起摆。](./assets/genesis.svg)](https://github.com/bliss-fox/Genesis/blob/main/native/world/README.md#本机观测)
 
