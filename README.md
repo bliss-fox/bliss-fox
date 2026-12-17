@@ -5,19 +5,17 @@
   </picture>
 </p>
 
-你好，我是 **镜微尘**。我用 Python 做 AI 工具，也喜欢弄清楚智能体为什么会出错。
+你好，我是 **镜微尘**。我用 Python 评测智能体，也为开源开发工具修复问题。
 
-<img align="left" width="42" height="42" src="./assets/lens.svg" alt="">
+<img src="./assets/lens.svg" width="30" height="30" align="center" alt=""> **[AgentLens](https://github.com/bliss-fox/AgentLens)** · 智能体评测
 
-**[AgentLens](https://github.com/bliss-fox/AgentLens)** [`离线自测 ↗`](https://github.com/bliss-fox/AgentLens#a-offline-evaluator-self-test)<br>
-追踪工具调用，定位智能体错误。
+换了一个版本，智能体在哪一步开始出错？我固定任务、随机种子和工具环境，逐次对比两个版本的调用记录。离线自测用 **6 个任务、10 个种子**，可重放 120 次脚本运行。<br>
+[离线自测](https://github.com/bliss-fox/AgentLens#a-offline-evaluator-self-test) · [评测记录](https://github.com/bliss-fox/AgentLens/blob/main/evidence/offline-benchmark.json)
 
-<img align="left" width="42" height="42" src="./assets/book.svg" alt="">
+<img src="./assets/branch.svg" width="30" height="30" align="center" alt=""> **[GraphFlow](https://github.com/Roarpeng/GraphFlow)** · [7 个 PR 已合并](https://github.com/Roarpeng/GraphFlow/pulls?q=is%3Apr+author%3Abliss-fox+is%3Amerged)
 
-**[RAG Assistant](https://github.com/bliss-fox/rag-knowledge-assistant)** [`评测报告 ↗`](https://github.com/bliss-fox/rag-knowledge-assistant/blob/main/EVALUATION_REPORT.md)<br>
-用 21 道题对比四种检索策略。
+我为这款开源代码知识图谱工具修复了几个容易被忽略的问题，并补上了回归测试。
 
-<img align="left" width="42" height="42" src="./assets/code.svg" alt="">
-
-**[AI Coding Assistant](https://github.com/bliss-fox/ai-coding-assistant)** [`项目复盘 ↗`](https://github.com/bliss-fox/ai-coding-assistant/blob/master/PROJECT_REFLECTION.md)<br>
-分析报错，给出代码修改建议。
+- [#73](https://github.com/Roarpeng/GraphFlow/pull/73) **配置保护**　安装器遇到无法解析的配置时备份原件并拒绝覆盖，正常更新时采用原子写入。
+- [#67](https://github.com/Roarpeng/GraphFlow/pull/67) **符号重命名**　重命名 `el` 时不再误改 `$el`，也支持中文标识符。
+- [#71](https://github.com/Roarpeng/GraphFlow/pull/71) **测试选择**　修正 Git 路径解析，让中文文件名的变更也能匹配到相关测试。
