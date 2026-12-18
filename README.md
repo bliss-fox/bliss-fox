@@ -13,7 +13,7 @@ My work spans **computational mechanics and systems software**. I use C++20 simu
 
 ### [Genesis](https://github.com/bliss-fox/Genesis)　机械系统设计与仿真 / Mechanical simulation
 
-从零件到整条产线，设计者用几何、运动副、驱动和控制逻辑构建可运行的机械系统。**C++20 世界内核**从同一设计版本生成 OCCT 几何与 Chrono 多体动力学模型，协调物理步进和 PLC 扫描周期。AI 在隔离副本中探索方案，仿真器独立核算负载吸收的功、能量收支与约束残差。
+设计者用零件、运动副、驱动和控制逻辑构建机器与产线。**C++20 仿真内核**从同一设计版本生成 OCCT 几何与 Chrono 多体动力学模型，协调物理步进与 PLC 扫描周期。AI 在隔离副本中比较方案，仿真器独立核算负载做功、能量收支和约束残差。
 
 Designers compose parts, joints, actuators, and controllers into machines and production lines. A **C++20 simulation kernel** derives OCCT geometry and Chrono multibody models from one design revision and coordinates physics steps with PLC scans. AI explores design alternatives in isolation. The simulator independently checks work delivered to the load, energy balance, and constraint residuals.
 
