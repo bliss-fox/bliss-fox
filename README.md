@@ -1,5 +1,5 @@
 <p>
-  <img src="./assets/motion.png" width="100%" alt="镜微尘 · BLISS-FOX — 无声铃鹿与运动轨迹 / Silence Suzuka on a night track with a motion-capture overlay">
+  <img src="./assets/orbits.png" width="100%" alt="青金曲线绕成相互交叠的环面 / Interwoven teal and gold curves on a dark background">
 </p>
 
 **南京大学 · 软件工程硕士在读**<br>
