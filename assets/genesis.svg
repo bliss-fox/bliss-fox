@@ -1,57 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="272" viewBox="0 0 960 272" role="img" aria-labelledby="title desc">
   <title id="title">Genesis · 移动支点，改变起摆方向</title>
-  <desc id="desc">同一块 L 形板从静止释放 20 毫秒。支点从左端量起 60 毫米时顺时针摆动，120 毫米时逆时针摆动。金色圆点为支点，黑白圆点为质心。</desc>
+  <desc id="desc">同一块 L 形板从静止释放 20 毫秒。支点从左端量起 60 毫米时顺时针摆动，角速度 −2.105 rad/s。120 毫米时逆时针摆动，角速度 +1.749 rad/s。金色圆点为支点，黑白圆点为质心。</desc>
   <defs>
     <style>
-      text { text-anchor:middle; font:600 26px system-ui,"Microsoft YaHei",sans-serif; font-variant-numeric:tabular-nums; fill:#284c40 }
-      .paper { fill:#f7f6e9 } .grid { stroke:#507f65;opacity:.10 } .axis { stroke:#739680 }
-      .arrow { stroke:#b2581b } .head { fill:#b2581b }
-      @media (prefers-color-scheme:dark) {
-        text { fill:#e1eee0 } .paper { fill:#142920 } .grid { stroke:#a7c4ae;opacity:.12 }
-        .axis { stroke:#9ebba4 } .arrow { stroke:#ffc465 } .head { fill:#ffc465 }
-      }
+      text { font: 600 27px system-ui, "Microsoft YaHei", sans-serif; text-anchor: middle; font-variant-numeric: tabular-nums; fill: #edf1ff }
+      .reading { font-size: 29px; fill: currentColor }
+      .axis { fill: none; stroke: #7785a9; stroke-width: 1.6 }
+      .guide { fill: none; stroke: #ffd38a; stroke-width: 1.8; stroke-dasharray: 4 5 }
     </style>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path class="grid" d="M0 24V0H24" stroke-width="1.6" fill="none"/>
+      <path d="M0 24V0H24" fill="none" stroke="#778cb9" stroke-width="1.4" opacity=".17"/>
     </pattern>
-    <linearGradient id="sage" x1="0" y1="0" x2=".8" y2="1">
-      <stop stop-color="#b7cf94"/><stop offset="1" stop-color="#7eab7a"/>
+    <linearGradient id="metal" x1="0" y1="0" x2=".88" y2="1">
+      <stop stop-color="#ebf5ff" stop-opacity=".24"/>
+      <stop offset=".5" stop-color="#c6e3ff" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#11182a" stop-opacity=".3"/>
     </linearGradient>
     <!-- Front view of native/world/examples/plate.json. Scale is 1.8 units per mm. -->
     <path id="outline" d="M96 185H384V77H204V149H96Z"/>
     <g id="plate">
-      <use xlink:href="#outline" transform="translate(0 7)" fill="#386751" stroke="#244b3b" stroke-width="3" stroke-linejoin="round"/>
-      <use xlink:href="#outline" fill="url(#sage)" stroke="#244b3b" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M100 154h109V82h170" stroke="#d2e4b0" stroke-width="3" fill="none"/>
-      <path d="M110 158H370M270 88V176" stroke="#36593b" stroke-width="1.6" stroke-dasharray="7 5" opacity=".75"/>
+      <path class="axis" d="M96 54H384M96 47V61M132 50V58M168 50V58M204 50V58M240 47V61M276 50V58M312 50V58M348 50V58M384 47V61"/>
+      <path d="M96 63V144" stroke="#667797" stroke-width="1.4" stroke-dasharray="4 6"/>
+      <use xlink:href="#outline" transform="translate(0 7)" fill="#121c34" stroke="currentColor" stroke-opacity=".54" stroke-width="1.8"/>
+      <use xlink:href="#outline" fill="currentColor" fill-opacity=".33"/>
+      <use xlink:href="#outline" fill="url(#metal)" stroke="currentColor" stroke-width="2.6"/>
+      <path d="M110 158H370M270 88V176" stroke="#e7edff" stroke-width="1.6" stroke-dasharray="8 5" opacity=".66"/>
       <g transform="translate(270 137)">
-        <circle r="10" fill="#fff9e8" stroke="#18372c" stroke-width="2.5"/>
-        <path d="M0 0V-10A10 10 0 0 1 10 0H-10A10 10 0 0 0 0 10Z" fill="#18372c"/>
+        <circle r="11" fill="#fff" stroke="#070a12" stroke-width="2.5"/>
+        <path d="M0 0V-11A11 11 0 0 1 11 0H-11A11 11 0 0 0 0 11Z" fill="#070a12"/>
       </g>
     </g>
     <g id="pivot">
-      <circle cy="2" r="14" fill="#254633"/>
-      <circle r="13" stroke="#513a1f" stroke-width="2.8" fill="#ffbe4a"/>
-      <circle cy="-1" r="6.4" fill="#fff0bc" stroke="#905212" stroke-width="1.6"/>
+      <path class="guide" d="M0 60V144"/>
+      <path d="M-5 49H5L0 59Z" fill="#ffd38a"/>
+      <circle cy="158" r="14" fill="#0c1020" stroke="#ffcf7e" stroke-width="2"/>
+      <circle cy="158" r="9" fill="#ffcf7e"/>
     </g>
-    <g id="turn">
-      <path class="arrow" d="M406 86Q426 134 410 181" stroke-width="6.5" fill="none" stroke-linecap="round"/>
-      <path class="head" d="M400 200 398 169 426 181Z"/>
+    <g id="turn" fill="currentColor">
+      <path d="M408 80Q432 132 410 182" stroke="currentColor" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <path d="M400 199 402 167 411 178 425 178Z"/>
     </g>
   </defs>
-  <rect width="960" height="272" rx="20" class="paper"/>
-  <rect width="960" height="272" rx="20" fill="url(#grid)"/>
-  <path class="axis" d="M480 24V248" stroke-width="1.5" stroke-dasharray="5 6" opacity=".7"/>
-  <text x="240" y="46">支点 x = 60 mm</text>
-  <use xlink:href="#plate"/>
-  <use xlink:href="#pivot" x="204" y="158"/>
-  <use xlink:href="#turn"/>
-  <text x="240" y="242">顺时针　−2.105 rad/s</text>
-  <g transform="translate(480)">
-    <text x="240" y="46">支点 x = 120 mm</text>
+  <rect width="960" height="272" rx="10" fill="#0c1020"/>
+  <rect y="44" width="960" height="160" fill="url(#grid)"/>
+  <path d="M480 18V254M24 209H456M504 209H936" stroke="#35405c" stroke-width="1.5"/>
+  <g color="#82e1fb">
+    <text x="240" y="33">支点 x = 60 mm</text>
     <use xlink:href="#plate"/>
-    <use xlink:href="#pivot" x="312" y="158"/>
+    <use xlink:href="#pivot" x="204"/>
+    <use xlink:href="#turn"/>
+    <text x="240" y="250">顺时针　<tspan class="reading">−2.105 rad/s</tspan></text>
+  </g>
+  <g transform="translate(480)" color="#c0a4ff">
+    <text x="240" y="33">支点 x = 120 mm</text>
+    <use xlink:href="#plate"/>
+    <use xlink:href="#pivot" x="312"/>
     <use xlink:href="#turn" transform="translate(480) scale(-1 1)"/>
-    <text x="240" y="242">逆时针　+1.749 rad/s</text>
+    <text x="240" y="250">逆时针　<tspan class="reading">+1.749 rad/s</tspan></text>
   </g>
 </svg>
