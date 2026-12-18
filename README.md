@@ -15,7 +15,7 @@ I build rigid-body simulators in **C++20** and use **Python** to check numerical
 
 **All five time steps passed the first-step check. Only two passed the full trajectory test.** I use OCCT for mass properties and Project Chrono for dynamics. An independent RK4 solver checks each frame, and a separate SciPy DOP853 test verifies the peak error and when it occurs.
 
-[![支点右移 60 mm 后摆向反转。Moving the gold pivot 60 mm to the right reverses the initial swing.](./assets/genesis.svg)](https://github.com/bliss-fox/Genesis/blob/384051188b19a75cca901aeb5f90d4a6f56ba36e/native/world/README.md#L59-L68)
+[![支点右移 60 mm 后摆向反转。Moving the gold pivot 60 mm to the right reverses the initial swing.](./assets/genesis-pivot.svg)](https://github.com/bliss-fox/Genesis/blob/384051188b19a75cca901aeb5f90d4a6f56ba36e/native/world/README.md#L59-L68)
 
 金色支点越过黑白质心标记，初始摆向随之反转。图中是释放后 **20 ms** 的角速度。固定左图支点，在约 **1 s** 的基准实验中将步长从 16.667 ms 缩至 0.25 ms，最大角度误差从 **9.80° 降至 0.12°**。
 
