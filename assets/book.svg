@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#fff0d0"/>
-  <g fill="none" stroke="#304832" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M9 18h46v31q-12-2-23 3-11-5-23-3Z" fill="#78a06b"/>
-    <path d="M13 14q11-1 19 5 8-6 19-5v30q-10-1-19 5-9-6-19-5Z" fill="#fffdf3"/>
-    <path d="M32 19v29"/>
-    <path d="M18 23q5 0 9 2m-9 4q5 0 9 2m-9 4q5 0 9 2m11-2q4-2 8-2" stroke="#95aa7c" stroke-width="2"/>
-    <path d="M38 16v13l4-3 4 1V14q-5 0-8 2Z" fill="#f6b538" stroke-width="1.6"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" fill="#fff0d0" rx="16"/><g fill="none" stroke="#304832" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"><path fill="#78a06b" d="M9 18h46v31q-12-2-23 3-11-5-23-3Z"/><path fill="#fffdf3" d="M13 14q11-1 19 5 8-6 19-5v30q-10-1-19 5-9-6-19-5Z"/><path d="M32 19v29"/><path stroke="#95aa7c" stroke-width="2" d="M18 23q5 0 9 2m-9 4q5 0 9 2m-9 4q5 0 9 2m11-2q4-2 8-2"/><path fill="#f6b538" stroke-width="1.6" d="M38 16v13l4-3 4 1V14q-5 0-8 2Z"/></g></svg>
