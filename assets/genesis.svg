@@ -12,10 +12,10 @@
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M0 24V0H24" fill="none" stroke="#008365" stroke-width="1.4" opacity=".12"/>
     </pattern>
-    <g id="stripes">
-      <path d="M0 42 23 0H54L31 42Z" fill="#008365"/>
-      <path d="M39 42 62 0H69L46 42Z" fill="#ffca4e"/>
-      <path d="M55 42 78 0H82L59 42Z" fill="#f3fbf7" opacity=".7"/>
+    <g id="samples">
+      <path d="M12 21H51" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="12" cy="21" r="2.6" fill="currentColor"/>
+      <circle cx="51" cy="21" r="4" fill="currentColor"/>
     </g>
     <!-- Front view of native/world/examples/plate.json. Scale is 1.8 units per mm. -->
     <path id="outline" d="M96 185H384V77H204V149H96Z"/>
@@ -43,9 +43,9 @@
     </g>
   </defs>
   <rect x="1" y="1" width="958" height="270" rx="10" fill="#f3fbf7" stroke="#008365" stroke-opacity=".32" stroke-width="2"/>
-  <path d="M0 42V10Q0 0 10 0H950Q960 0 960 10V42Z" fill="#063e40"/>
-  <use xlink:href="#stripes" x="13"/>
-  <use xlink:href="#stripes" transform="translate(947 42) rotate(180)"/>
+  <path d="M0 42V10Q0 0 10 0H950Q960 0 960 10V42Z" fill="#06252b"/>
+  <use xlink:href="#samples" x="5" color="#75dec8"/>
+  <use xlink:href="#samples" transform="translate(955 42) rotate(180)" color="#ffd497"/>
   <path d="M480 10V32" stroke="#f3fbf7" stroke-opacity=".35" stroke-width="2"/>
   <rect y="44" width="960" height="160" fill="url(#grid)"/>
   <path d="M480 42V256M24 209H456M504 209H936" stroke="#008365" stroke-opacity=".35" stroke-width="1.5"/>
