@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="272" viewBox="0 0 960 272" role="img" aria-labelledby="title desc">
-  <title id="title">Genesis · 移动支点，改变起摆方向</title>
+  <title id="title">Genesis · 移动支点，改变起摆方向 / Moving the pivot reverses the swing</title>
   <desc id="desc">同一块 L 形板从静止释放 20 毫秒。支点从左端量起 60 毫米时顺时针摆动，角速度 −2.105 rad/s。120 毫米时逆时针摆动，角速度 +1.749 rad/s。金色圆点为支点，黑白圆点为质心。</desc>
   <defs>
     <style>
@@ -50,17 +50,17 @@
   <rect y="44" width="960" height="160" fill="url(#grid)"/>
   <path d="M480 42V256M24 209H456M504 209H936" stroke="#008365" stroke-opacity=".35" stroke-width="1.5"/>
   <g color="#008365">
-    <text class="heading" x="240" y="31">支点 x = 60 mm</text>
+    <text class="heading" x="240" y="31">支点 / Pivot　x = 60 mm</text>
     <use xlink:href="#plate"/>
     <use xlink:href="#pivot" x="204"/>
     <use xlink:href="#turn"/>
-    <text x="240" y="250">顺时针　<tspan class="reading">−2.105 rad/s</tspan></text>
+    <text x="240" y="250">顺时针 CW　<tspan class="reading">−2.105 rad/s</tspan></text>
   </g>
   <g transform="translate(480)" color="#106a9d">
-    <text class="heading" x="240" y="31">支点 x = 120 mm</text>
+    <text class="heading" x="240" y="31">支点 / Pivot　x = 120 mm</text>
     <use xlink:href="#plate"/>
     <use xlink:href="#pivot" x="312"/>
     <use xlink:href="#turn" transform="translate(480) scale(-1 1)"/>
-    <text x="240" y="250">逆时针　<tspan class="reading">+1.749 rad/s</tspan></text>
+    <text x="240" y="250">逆时针 CCW　<tspan class="reading">+1.749 rad/s</tspan></text>
   </g>
 </svg>

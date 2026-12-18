@@ -1,4 +1,4 @@
-[镜微尘](https://github.com/bliss-fox)　/　工程札记
+[镜微尘](https://github.com/bliss-fox)　/　工程札记　·　[English](what-did-we-verify.en.md)
 
 # 两份报告都写着「通过」，我还会追问什么？
 
