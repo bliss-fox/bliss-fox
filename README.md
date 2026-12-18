@@ -1,5 +1,5 @@
 <p>
-  <img src="./assets/nocturne.png" width="100%" alt="镜微尘 · BLISS-FOX。雨夜的高楼映在玻璃窗上，一位黑发、戴银色长耳坠的女性回眸望向窗边。">
+  <img src="./assets/suzuka.png" width="100%" alt="镜微尘 · BLISS-FOX。《赛马娘》无声铃鹿同人插画。蓝天下，身穿绿白胜负服的无声铃鹿迎风跑过草地赛道。">
 </p>
 
 你好，我是 **镜微尘**。我用 C++ 模拟机械运动，用 Python 评测智能体。
