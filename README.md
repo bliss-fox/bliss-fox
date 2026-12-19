@@ -2,7 +2,7 @@
   <img src="./assets/orbits.png" width="100%" alt="青金曲线绕成相互交叠的环面 / Interwoven teal and gold curves on a dark background">
 </p>
 
-# 一个人能创造什么？　What can one person build?
+# 一个人能创造什么？　What can one person build?
 
 **南京大学 · 软件工程硕士在读**<br>
 Master’s student in Software Engineering at Nanjing University
@@ -11,7 +11,7 @@ Master’s student in Software Engineering at Nanjing University
 
 **I want to turn imagination into complex, working systems.** I’m curious about how machines move, how computers work, and how complex systems evolve. I build multibody simulations in C++20, study how the order of events shapes system behavior, and explore how far one engineer can go with AI.
 
-[工程札记 / Notes](#notes)　·　[项目 / Projects](#projects)　·　[开源 / Open source](#open-source)　·　[长期愿景 / The long game](#vision)
+[工程札记 / Notes](#notes)　·　[项目 / Projects](#projects)　·　[开源 / Open source](#open-source)　·　[长期愿景 / Vision](#vision)
 
 ## 工程哲学 · How I think
 
@@ -25,18 +25,18 @@ The designer gets to choose the mechanism. Physics gets to decide whether it mov
 
 <a id="notes"></a>
 
-## 工程札记 · Selected engineering notes
+## 工程札记 · Field notes
 
-| 研究方向 · Field | 中文 | English |
-| :--- | :--- | :--- |
-| 独立校验<br>Independent checks | [断电之后，谁还在做功？](notes/after-cutoff.md) | [Who is doing work after the motor cuts out?](notes/after-cutoff.en.md) |
-| 并发与生命周期<br>C++20 concurrency | [一个算对的结果，为什么不能显示？](notes/late-result.md) | [When a correct result arrives too late](notes/late-result.en.md) |
-| 过程与终态<br>Paths and outcomes | [两份报告都写着「通过」，我还会追问什么？](notes/what-did-we-verify.md) | [Both reports say “pass.” What did we verify?](notes/what-did-we-verify.en.md) |
-| 控制与仿真<br>Control and simulation | [多速率仿真中的控制时序与回归验证](notes/control-timing.md) | [Verifying control timing in a multirate simulation](notes/control-timing.en.md) |
+| 中文 | English |
+| :--- | :--- |
+| [断电之后，谁还在做功？](notes/after-cutoff.md)<br>计算力学 · 分段积分与能量核算 | [Who is doing work after the motor cuts out?](notes/after-cutoff.en.md)<br>Mechanics · Piecewise integration and energy balance |
+| [一个算对的结果，为什么不能显示？](notes/late-result.md)<br>C++20 · 内存可见性与过期结果 | [When a correct result arrives too late](notes/late-result.en.md)<br>C++20 · Memory visibility and stale results |
+| [两份报告都写着「通过」，我还会追问什么？](notes/what-did-we-verify.md)<br>系统验证 · 轨迹、终态与反例 | [Both reports say “pass.” What did we verify?](notes/what-did-we-verify.en.md)<br>Verification · Traces, final states, and counterexamples |
+| [多速率仿真中的控制时序与回归验证](notes/control-timing.md)<br>系统设计推演 · 采样与执行延迟 | [Verifying control timing in a multirate simulation](notes/control-timing.en.md)<br>Design study · Sampling and actuation delay |
 
 <a id="projects"></a>
 
-## 我在做的三个项目 · What I’m building
+## 三个项目 · What I’m building
 
 ### [Genesis](https://github.com/bliss-fox/Genesis)　从几何到运动 · From geometry to motion
 
