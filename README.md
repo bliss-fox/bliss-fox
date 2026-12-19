@@ -2,73 +2,81 @@
   <img src="./assets/orbits.png" width="100%" alt="青金曲线绕成相互交叠的环面 / Interwoven teal and gold curves on a dark background">
 </p>
 
-# 我想造一台源码里找不到的机器
+# 一个人能够创造怎样的世界？
 
-*I want to build a machine you won’t find in the source code.*
+*What worlds can one person create?*
 
-我在南京大学读软件工程硕士，和 AI 一起用 C++20 写 [Genesis](https://github.com/bliss-fox/Genesis)，一个可以亲手造机器的物理世界。
+我在南京大学攻读软件工程硕士学位。我对人工智能最感兴趣的地方，是它正在改变一个人能够独立探索和创造的边界。
 
-第一台机器要干什么，可以先定。比如，让一根轴朝一个方向不停地转，带着另一根轴克服阻力来回摆。
+如果我随时可以和 AI 讨论数学、推导物理模型、读懂陌生的代码、设计复杂系统，那么我的想象力与现实之间还隔着多远？
 
-至于用几根杆、支点放哪儿、零件怎么连，我想等这版引擎定下来再动笔。要是太早画好图纸，我怕自己写着写着，顺手就把答案也写进去了。
+我想亲自探索这个问题。
 
-到那天，我会关掉 AI，移走样机，在空白工作台上画下第一个零件。
+**我向往这样的创造自由——当一个足够有趣的想法出现时，有能力亲手将它变成现实。**
 
-**我想让造机器的我，给写引擎的我一个惊喜。**
+I’m a master’s student in Software Engineering at Nanjing University. What fascinates me about AI is how it changes what one person can explore and build.
 
-I’m a master’s student in Software Engineering at Nanjing University. With AI as a coding partner, I’m building [Genesis](https://github.com/bliss-fox/Genesis), a C++20 physics sandbox for inventing machines.
+If I can turn to AI at any hour to work through the math, derive a physical model, explore an unfamiliar codebase or design a complex system, how much distance is left between what I imagine and what I can make? I want to find out for myself.
 
-I can give the first machine a job today. Say one shaft spins continuously in one direction. Make a second shaft swing back and forth against a load.
+**I want the freedom to create. When an idea captures my imagination, I want to be able to bring it to life with my own hands.**
 
-How many links? Where do the pivots go? I’m saving the sketch until I freeze this version of the engine. Draw it too soon and I might slip the answer into the code without noticing.
+[工程哲学 / Philosophy](#philosophy)　·　[实践 / Projects](#projects)　·　[札记 / Notes](#notes)　·　[开源 / Open source](#open-source)　·　[愿景 / Vision](#vision)
 
-Then I’ll turn off AI, put the examples away, and draw the first part on an empty workbench. **I want the inventor in me to surprise the engineer who built the simulator.**
+<a id="philosophy"></a>
 
-[项目 / Projects](#projects)　·　[工程札记 / Notes](#notes)　·　[开源 / Open source](#open-source)　·　[长期愿景 / Vision](#vision)
+## AI 时代的超级个体 · The AI-augmented individual
+
+我把「超级个体」当作一个值得亲自做的长期实验。有些工程，我原以为要学上几年才敢动手。有了 AI，今天就可以开始。可几年以后，那些借来的能力，有多少会变成我自己的知识、直觉与判断力？
+
+我用 Codex 读源码、比较方案、实现功能。关掉对话窗口，代码会留在 Git 里。**至于我学到了多少，我更愿意换一道题来试。**
+
+My work with AI is a long-term experiment in what one person can do. I can start projects today that I once thought would take years of study to attempt. What happens to me over those years? How much of the expertise I borrow will become knowledge, intuition and judgment of my own?
+
+I use Codex to read source code, weigh alternatives and write software. When I close the chat, Git keeps the code. **To find out what I’ve kept, I change the problem.**
+
+## 让问题带我跨越学科 · Following a question across disciplines
+
+**我希望由问题决定我需要学习什么，而不让已有的专业背景决定我能够提出什么问题。**
+
+写两篇工程札记时，我发现自己在两个领域里问了同一个问题。**条件变了，什么必须立刻停下，什么还可以继续？**
+
+[电机断电](notes/after-cutoff.md)，转子可以靠已有的动能继续转，电机输入的功却不能再增加。[设计图改了](notes/late-result.md)，后台可以算完旧任务，结果却不能再写回新设计。
+
+在力学里，我得算清每一份能量的去向。在 C++20 里，我得分清一份结果什么时候可以安全读取，什么时候仍有资格显示。一个学科教会我的提问方式，成了我走进另一个学科的起点。
+
+**I want my questions to guide what I learn, and I want to be free to ask questions well beyond my training.**
+
+Writing two field notes, I found myself asking the same question twice. **When the conditions change, what has to stop immediately? What can carry on?**
+
+[Cut power to a motor](notes/after-cutoff.en.md) and the rotor can keep spinning on stored energy. The motor’s cumulative work must stop increasing. [Edit a design](notes/late-result.en.md) and a worker thread can finish the old calculation. Its result has lost the right to update the new design.
+
+In mechanics, I have to account for where the energy goes. In C++20, I have to distinguish a result that’s safe to read from one that still belongs on screen. A question I learned to ask in one field gives me a way into another.
 
 <a id="projects"></a>
 
-## 我凭什么相信自己的程序？ · What would convince me?
+## 工程创造力 · Ideas in practice
 
-### [Genesis](https://github.com/bliss-fox/Genesis)　一次让我放心的失败 · A reassuring failure
+我希望自己能够保留科学家的好奇心、工程师的严谨，以及创造者对未知事物的想象力。我喜欢做工程。只要把一个想法做出来，现实就有机会反驳我。
 
-「输出轴的摆幅至少要有 250°。」这句话应该写进程序的哪一部分？
+I want to keep a scientist’s curiosity, an engineer’s rigor and an inventor’s imagination. I love engineering because every time I build something, I give reality a chance to prove me wrong.
 
-我让同一套四连杆机构[跑了三次](https://github.com/bliss-fox/Genesis/blob/89fff2737fff169c8b4dbd5e3be4855c938daabe/native/world/tests/m26_contract.cpp#L657-L681)。第一次不设目标。第二次考核输入转角和对负载做的功，通过。第三次换成上面那条要求，没通过。最让我放心的是，[三份轨迹快照逐字节相同](https://github.com/bliss-fox/Genesis/blob/89fff2737fff169c8b4dbd5e3be4855c938daabe/tests/test_m26_headless.py#L637-L652)。
+### [Genesis](https://github.com/bliss-fox/Genesis)　创造复杂系统 · Building complex systems
 
-OCCT 从几何和密度算出质量与惯量，Project Chrono 根据受力和约束求出运动。目标角度只交给验收程序。**我可以改主意，牛顿不用。**
+我和 AI 一起用 C++20 搭建一个可以亲手造机器的物理世界。我给自己留了一道[考题](https://github.com/bliss-fox/Genesis/blob/main/docs/PROJECT_VISION.md)。等引擎定版，关掉 AI，移走样机，我能否从空白工作台造出一台源码里找不到、又能[带载做功](https://github.com/bliss-fox/Genesis/blob/89fff2737fff169c8b4dbd5e3be4855c938daabe/docs/reviews/M2.6.md)的机器？
 
-“The output shaft must swing through at least 250°.” Where in the code should that sentence live?
+With AI as a coding partner, I’m building a physics sandbox in C++20. [My test](https://github.com/bliss-fox/Genesis/blob/main/docs/PROJECT_VISION.md) comes after I freeze the engine. With AI off and the examples gone, can I invent a machine the code never anticipated and [make it work under load](https://github.com/bliss-fox/Genesis/blob/89fff2737fff169c8b4dbd5e3be4855c938daabe/docs/reviews/M2.6.md)?
 
-I ran [the same four-bar linkage three times](https://github.com/bliss-fox/Genesis/blob/89fff2737fff169c8b4dbd5e3be4855c938daabe/native/world/tests/m26_contract.cpp#L657-L681). First, no target. Next, minimum input rotation and work done against the load. It passed. Then I tried the 250° requirement. It failed. What reassured me was that [all three sets of snapshots were identical down to the last byte](https://github.com/bliss-fox/Genesis/blob/89fff2737fff169c8b4dbd5e3be4855c938daabe/tests/test_m26_headless.py#L637-L652).
+### [ReplayDelta](https://github.com/bliss-fox/ReplayDelta)　理解复杂系统 · Understanding complex systems
 
-OCCT computes mass and inertia from geometry and density. Project Chrono solves for motion under forces and constraints. Only the acceptance check needs the target angle. **I changed my mind. Newton didn’t.**
+[四笔订单，两次回放](https://github.com/bliss-fox/ReplayDelta/blob/ca8d5f6bd324b22e748387eb1413e0cad1f8555b/experiments/cross-check/result.txt)。订单簿最后都空了，第一笔成交的买家却换了人。我想从数百万条事件里找到两次运行最早的分歧，把它缩成[几行能用纸笔复核的记录](https://github.com/bliss-fox/ReplayDelta/blob/ca8d5f6bd324b22e748387eb1413e0cad1f8555b/experiments/cross-check/probe.cpp#L70-L121)。
 
-[设计愿景 / Vision](https://github.com/bliss-fox/Genesis/blob/main/docs/PROJECT_VISION.md) · [动力与负载复核 / Power and load review](https://github.com/bliss-fox/Genesis/blob/89fff2737fff169c8b4dbd5e3be4855c938daabe/docs/reviews/M2.6.md) · [当前进度 / Status](https://github.com/bliss-fox/Genesis/blob/main/docs/ARCHITECTURE.md#genesis-release)
+[Four orders, two replays](https://github.com/bliss-fox/ReplayDelta/blob/ca8d5f6bd324b22e748387eb1413e0cad1f8555b/experiments/cross-check/result.txt). Both books end empty, yet the first buyer changes. I want to find the first divergence in millions of events and reduce it to [a case someone else can check by hand](https://github.com/bliss-fox/ReplayDelta/blob/ca8d5f6bd324b22e748387eb1413e0cad1f8555b/experiments/cross-check/probe.cpp#L70-L121).
 
-### [ReplayDelta](https://github.com/bliss-fox/ReplayDelta)　空订单簿里看不见的事 · What an empty book can hide
+### [TraceDesk](https://github.com/bliss-fox/TraceDesk)　积累工程判断力 · Developing engineering judgment
 
-做仿真时，我担心两条轨迹走了不同的路，恰好在最后一帧相遇。为了把这件事看清楚，我换了个能用纸笔算完的例子。
+几个月后重读一段和 AI 一起写的代码，我还能解释当初为什么这样选吗？我从[让离线原型记住一条反证](https://github.com/bliss-fox/TraceDesk/blob/ee1b0b055b483b4d44412fc419bfcc64a69a3b60/examples/client/client.test.mts#L17-L55)开始，想把[做出判断的过程](https://github.com/bliss-fox/TraceDesk/blob/main/docs/product-form.md)也留给未来的自己。
 
-四笔同价订单，同一个撮合器。按文件顺序读，第一笔成交给了 A。按记录时间读，给了 B。最后两边的订单簿都空了。第一笔成交发生在第三条输入，分歧却从第一条就开始了。我想让 ReplayDelta 把这样一段差异从几百万条事件里挑出来，缩成另一个人也能用纸笔复核的几行。
-
-Two trajectories can meet in the last frame after taking different paths. I wanted an example small enough to work through with a pencil.
-
-Four orders, one price, one matching engine. Reading in file order gave the first fill to A. Reading by timestamp gave it to B. Both books ended empty. The first trade happened at event three, but the inputs had already diverged at event one. My goal for ReplayDelta is to take a failure buried in millions of events and shrink it to a few lines someone else can check by hand.
-
-[六行原始输出 / Raw trace](https://github.com/bliss-fox/ReplayDelta/blob/ca8d5f6bd324b22e748387eb1413e0cad1f8555b/experiments/cross-check/result.txt) · [C++20 实验 / C++20 probe](https://github.com/bliss-fox/ReplayDelta/blob/ca8d5f6bd324b22e748387eb1413e0cad1f8555b/experiments/cross-check/probe.cpp#L70-L121) · [开源选型 / Systems survey](https://github.com/bliss-fox/ReplayDelta/blob/main/docs/research.md)
-
-### [TraceDesk](https://github.com/bliss-fox/TraceDesk)　写给几个月后的自己 · For my future self
-
-几个月后再打开一个项目，我最希望找回的，可能是当初让我犹豫过的那条失败记录。
-
-在 TraceDesk 的一个合成实验里，执行器本该在第 17 步动作，有一次却在第 16 步就动了。后来清单退回旧版，只剩下准时的那次记录。重新打开用 TypeScript 和 SQLite 写的离线原型，仍能查到那条反证。**我还欠那一步一个解释。**
-
-When I reopen a project months later, the one thing I most want to recover might be the failed run that gave me pause.
-
-In a synthetic test for TraceDesk, an actuator fires at step 16 instead of step 17. Later, the evidence list rolls back to a version that contains only the on-time run. The offline TypeScript and SQLite prototype remembers the conflict across restarts. **I still owe that early step an explanation.**
-
-[产品构想 / Product design](https://github.com/bliss-fox/TraceDesk/blob/main/docs/product-form.md) · [原型 / Prototype](https://github.com/bliss-fox/TraceDesk/blob/ee1b0b055b483b4d44412fc419bfcc64a69a3b60/examples/client/monitor.mts#L68-L126) · [反例测试 / Regression tests](https://github.com/bliss-fox/TraceDesk/blob/ee1b0b055b483b4d44412fc419bfcc64a69a3b60/examples/client/client.test.mts#L17-L55)
+Months after working on a piece of code with AI, could I still explain why I chose that design? I started by [teaching an offline prototype to retain conflicting evidence](https://github.com/bliss-fox/TraceDesk/blob/ee1b0b055b483b4d44412fc419bfcc64a69a3b60/examples/client/client.test.mts#L17-L55). I want my future self to be able to [reconstruct the decision](https://github.com/bliss-fox/TraceDesk/blob/main/docs/product-form.md).
 
 <a id="notes"></a>
 
@@ -80,6 +88,16 @@ In a synthetic test for TraceDesk, an actuator fires at step 16 instead of step 
 | [一个算对的结果，为什么不能显示？](notes/late-result.md)<br>C++20 · 内存可见性与过期结果 | [When a correct result arrives too late](notes/late-result.en.md)<br>C++20 · Memory visibility and stale results |
 | [两份报告都写着「通过」，我还会追问什么？](notes/what-did-we-verify.md)<br>系统验证 · 轨迹、终态与反例 | [Both reports say “pass.” What did we verify?](notes/what-did-we-verify.en.md)<br>Verification · Traces, final states, and counterexamples |
 | [多速率仿真中的控制时序与回归验证](notes/control-timing.md)<br>系统设计推演 · 采样与执行延迟 | [Verifying control timing in a multirate simulation](notes/control-timing.en.md)<br>Design study · Sampling and actuation delay |
+
+<details>
+<summary>实验记录与源码 · Experiments and source</summary>
+
+- **[Genesis](https://github.com/bliss-fox/Genesis/blob/main/docs/ARCHITECTURE.md#genesis-release)**　[只改验收条件，轨迹会变吗？ / Does changing the goal change the trajectory?](https://github.com/bliss-fox/Genesis/blob/89fff2737fff169c8b4dbd5e3be4855c938daabe/native/world/tests/m26_contract.cpp#L657-L681)　[断言 / Assertions](https://github.com/bliss-fox/Genesis/blob/89fff2737fff169c8b4dbd5e3be4855c938daabe/tests/test_m26_headless.py#L637-L652)
+- **[ReplayDelta](https://github.com/bliss-fox/ReplayDelta/blob/main/docs/research.md)**　[哪一条输入先变了？ / Which input changed first?](https://github.com/bliss-fox/ReplayDelta/blob/ca8d5f6bd324b22e748387eb1413e0cad1f8555b/experiments/cross-check/result.txt)　[C++20](https://github.com/bliss-fox/ReplayDelta/blob/ca8d5f6bd324b22e748387eb1413e0cad1f8555b/experiments/cross-check/probe.cpp#L70-L121)
+- **[TraceDesk](https://github.com/bliss-fox/TraceDesk/blob/ee1b0b055b483b4d44412fc419bfcc64a69a3b60/examples/client/monitor.mts#L68-L126)**　[回退清单后，还能找到那次失败吗？ / Does a failure survive a rollback?](https://github.com/bliss-fox/TraceDesk/blob/ee1b0b055b483b4d44412fc419bfcc64a69a3b60/examples/client/client.test.mts#L17-L55)
+- **[AgentLens](https://github.com/bliss-fox/AgentLens)**　[评测器能复现自己的结果吗？ / Can the evaluator reproduce its own results?](https://github.com/bliss-fox/AgentLens/blob/c432c3e93e4412e7f196f08ed91767eedcc66e39/evidence/offline-benchmark.json#L193-L221)
+
+</details>
 
 <a id="open-source"></a>
 
@@ -93,45 +111,36 @@ Editing `中文模块.ts` could silently select zero tests because Git’s escap
 
 [Unicode 标识符重命名 / Unicode-aware renaming](https://github.com/Roarpeng/GraphFlow/pull/67) · [配置文件原子写入 / Atomic config writes](https://github.com/Roarpeng/GraphFlow/pull/73)
 
-## 关掉 AI 以后，什么留在我身上？ · What stays with me?
-
-我用 Codex 读源码、比较方案、写实现、构造反例。关掉对话窗口，代码会留在 Git 里。至于我学到了多少，我更愿意换一道题来试。
-
-比如，[上一次](notes/late-result.md)是零件厚度变了，旧计算的结果不能再写回。这次我一毫米也不改，只让同一个设计算两次，第二次先算完。上一版的保护还管用吗？我想先在纸上把两次计算画出来，再去看那几行 C++。
-
-I use Codex to read source, explore designs, write code, and construct counterexamples. When I close the chat, Git keeps the code. To find out what I’ve kept, I change the problem.
-
-In [the original test](notes/late-result.en.md), editing a part made a pending result obsolete. This time, leave every dimension alone. Run the same design twice and let the second run finish first. Will the old safeguard still work? I want to draw both timelines on paper before I look at the C++.
-
-[AgentLens](https://github.com/bliss-fox/AgentLens) 是我研究智能体评测的项目。它的[离线自测](https://github.com/bliss-fox/AgentLens/blob/c432c3e93e4412e7f196f08ed91767eedcc66e39/evidence/offline-benchmark.json#L193-L221)用 120 次脚本运行检验评测过程能否复现。<br>
-In [AgentLens](https://github.com/bliss-fox/AgentLens), I study how to evaluate tool-using agents. Its 120 scripted runs check the reproducibility of the evaluator itself.
-
 <a id="vision"></a>
 
-## 探索个体创造力的边界 · The long game
+## 创造自由 · The freedom to create
 
-**我希望成为一个能够将想象力转化为复杂工程的人。**
+我生活在一个非常幸运的时代。
 
-AI 帮我省下的时间，我想花一部分去追究一根轴为什么这样转。从它的运动追到微分方程，追到求解器走过的每一个时间步，最后追到处理器执行的指令。然后再沿这条路走回来，亲手造出那台机器。
+人类正在将过去分散于无数专业领域中的知识与智慧，转化为一个普通人随时可以调用的能力。
 
-人工智能正在改变个人能够完成的事情。我愿意拥抱这种变化，借助它探索过去需要整个团队才能涉足的领域。同时，我希望始终保留独立思考、技术判断和亲手解决问题的能力。
+我常常在想，如果一个人拥有足够的好奇心，愿意长期学习数学、自然科学与计算机科学，又能够与人工智能深度协作，那么他一生能够探索多少领域，理解多少复杂的事物，创造多少曾经超出自己想象的东西？
 
-**当一个人拥有扎实的基础科学知识、成熟的软件工程能力，以及能够高效协作的人工智能时，他究竟能够创造出怎样的世界？**
+我希望能够在不同学科之间自由穿行，从基本原理出发，理解世界如何运行，再通过工程实践，将自己的想象变成现实。
 
-这将是我长期探索的问题。
+我希望每一次创造，都能够让我成为一个更有能力的创造者。
 
-**I want to turn imagination into complex, working systems.**
+**也许有一天，我能够独立完成今天的自己甚至不敢设想的工程。**
 
-I want to spend some of the time AI saves me figuring out why a single shaft turns the way it does. I’d like to follow that motion down to the differential equations, through each time step of the solver, all the way to the instructions a processor executes. Then I want to come back the other way and build the machine.
-
-Artificial intelligence is changing what an individual can accomplish. I want to explore problems that once required entire teams, while cultivating the ability to reason independently, exercise technical judgment, and solve difficult problems firsthand.
-
-**How far can one person go with a deep understanding of science, strong engineering skills, and the amplifying power of AI?**
-
-That is the question I intend to spend years exploring.
+**而我更期待的是，那时的我，又会产生怎样的想象力。**
 
 ---
 
-如果有一天你用 Genesis 造出了一台我没想到的机器，能不能先发我一张静止的图？我想猜猜它会怎么动。
+I feel lucky to be alive at a time like this.
 
-*If you ever build a machine in Genesis that I didn’t see coming, send me a still picture first. I’d love to guess how it moves.*
+Through AI, the knowledge and wisdom that generations have built up across countless disciplines are coming within reach of anyone with a question.
+
+I often wonder how much ground one person could cover in a lifetime. If I stay curious, spend years studying mathematics, the natural sciences and computer science, and learn to work closely with AI, how much of the world could I come to understand? What might I build that lies beyond my imagination today?
+
+I want to move freely between disciplines, reason from first principles about how the world works, and use engineering to make the things I imagine real.
+
+I hope that everything I make leaves me a little more capable of making the next thing.
+
+**Perhaps one day I’ll be able to build something on my own that I wouldn’t even dare imagine today.**
+
+**What I look forward to most is discovering what I’ll be able to imagine then.**
