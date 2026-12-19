@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="378" viewBox="0 0 1040 378" role="img" aria-labelledby="title desc">
+  <title id="title">断电后第一步的输入功 / Input work in the first step after cutoff</title>
+  <desc id="desc">The two samples are Pc and zero, h seconds apart. Interpolating power between them adds the gold triangle of area Pc h over two. The teal line shows zero input power throughout the open interval after cutoff.</desc>
+  <defs>
+    <pattern id="grid" width="42" height="38" patternUnits="userSpaceOnUse" x="194" y="103">
+      <path d="M42 0H0V38" fill="none" stroke="#173343" stroke-width="1.6"/>
+    </pattern>
+    <linearGradient id="fill" x2="0" y2="1">
+      <stop stop-color="#ffc56d" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#ffb654" stop-opacity=".14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1040" height="378" rx="16" fill="#071924"/>
+  <g font-family="Segoe UI, Helvetica, Arial, Microsoft YaHei, sans-serif" font-size="22" fill="#d8e7ed">
+    <path d="M47 43H95" stroke="#81eedc" stroke-width="5"/>
+    <text x="110" y="51">驱动功率 / Drive power</text>
+    <path d="M495 43H543" stroke="#ffd08c" stroke-width="4" stroke-dasharray="10 6"/>
+    <text x="558" y="51">原梯形积分 / Original trapezoid</text>
+    <rect x="110" y="83" width="838" height="210" fill="url(#grid)"/>
+    <path d="M110 83V293H963" fill="none" stroke="#82a0b2" stroke-width="2"/>
+    <path d="M110 83l-6 11h12zm853 210-11-6v12z" fill="#82a0b2"/>
+    <path d="M194 103H110M194 103V293M866 103V293" fill="none" stroke="#7a95a4" stroke-width="1.8" stroke-dasharray="4 6"/>
+    <path d="M194 103L866 293H194Z" fill="url(#fill)"/>
+    <path d="M194 103L866 293" fill="none" stroke="#ffd08c" stroke-width="4" stroke-dasharray="11 6"/>
+    <path d="M194 112V283" fill="none" stroke="#81eedc" stroke-width="3" stroke-dasharray="5 5"/>
+    <path d="M194 293H866" fill="none" stroke="#81eedc" stroke-width="5"/>
+    <circle cx="194" cy="293" r="7" fill="#071924" stroke="#81eedc" stroke-width="3"/>
+    <g fill="#fff0cf" stroke="#071924" stroke-width="2">
+      <circle cx="194" cy="103" r="8"/><circle cx="866" cy="293" r="8"/>
+    </g>
+    <g font-family="Cambria Math, Georgia, serif" font-size="29" font-style="italic" fill="#deedf2">
+      <text x="56" y="113">P<tspan font-size="19" dy="5">c</tspan></text>
+      <text x="179" y="337">t<tspan font-size="19" dy="5">c</tspan></text>
+      <text x="829" y="337">t<tspan font-size="19" dy="5">c</tspan><tspan dy="-5"> + h</tspan></text>
+      <text x="978" y="301">t</text>
+    </g>
+    <text x="75" y="300">0</text>
+    <text x="239" y="225" fill="#ffe0a5" font-size="21">多计的功 / Excess work</text>
+    <text x="239" y="265" fill="#fff2d6" font-family="Cambria Math, Georgia, serif" font-style="italic" font-size="31">ΔW = P<tspan font-size="20" dy="6">c</tspan><tspan dy="-6"> h / 2</tspan></text>
+    <text x="530" y="341" text-anchor="middle" fill="#a5bfd0" font-size="21">一个时间步 / One time step</text>
+  </g>
+</svg>
